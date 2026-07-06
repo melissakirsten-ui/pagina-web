@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades K-pop</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Comfortaa:wght@400;600&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Comfortaa', cursive;
+            background: linear-gradient(135deg, #ff9ed3, #c4a1ff, #9be6ff);
+            color: #4c1d95;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(135deg, #e11d48, #7e22ce);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            box-shadow: 0 15px 35px rgba(225, 29, 72, 0.3);
+        }
+        header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.1rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.4rem;
+            opacity: 0.95;
+        }
+        main {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+        }
+        article {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(192, 132, 252, 0.25);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        article:hover {
+            transform: translateY(-18px) rotate(2deg);
+            box-shadow: 0 25px 50px rgba(236, 72, 153, 0.35);
+        }
+        .card-image {
+            height: 220px;
+            background: linear-gradient(45deg, #db2777, #a855f7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+        }
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 16px;
+            border: 6px solid white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .card-content {
+            padding: 26px;
+            text-align: center;
+        }
+        .card-content h2 {
+            font-family: 'Poppins', sans-serif;
+            color: #831843;
+            font-size: 1.55rem;
+            margin-bottom: 14px;
+            line-height: 1.3;
+        }
+        .artigo-autor {
+            font-weight: 600;
+            color: #db2777;
+            margin-bottom: 18px;
+            font-size: 1.15rem;
+        }
+        .description {
+            line-height: 1.8;
+            color: #6b21a8;
+            margin-bottom: 24px;
+            font-size: 1.05rem;
+        }
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        button {
+            background: #fce7f3;
+            color: #9f1239;
+            border: 4px solid #f9a8d4;
+            padding: 14px 26px;
+            border-radius: 9999px;
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+        }
+        button:hover {
+            background: #ec4899;
+            color: white;
+            border-color: #be185d;
+            transform: scale(1.15) rotate(3deg);
+        }
+        svg {
+            width: 26px;
+            height: 26px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>✨ Curiosidades K-pop ✨</h1>
+        <p>Fatos fofos e incríveis dos seus grupos favoritos</p>
+    </header>
+    <main>
+        <div class="grid">
+            <article>
+                <div class="card-image">
+                    <img src="https://i.pinimg.com/736x/5c/1c/aa/5c1caa1399a671b8b15a67774f3ceccf.jpg" alt="BTS">
+                </div>
+                <div class="card-content">
+                    <h2>BTS - Recordes Mundiais</h2>
+                    <p class="artigo-autor">Por: Melissa</p>
+                    <p class="description">O BTS foi o primeiro grupo de K-pop a alcançar o topo da Billboard Hot 100 e já quebrou diversos recordes mundiais de streaming.</p>
+                    <div class="actions">
+                        <button class="like">
+                            <svg fill="#ec4899" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3 9.24 3 10.91 3.81 12 5.09 13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                            <span>0</span>
+                        </button>
+                        <button class="idea">
+                            <svg fill="none" stroke="#c084fc" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM3.75 21.75h16.5" />
+                            </svg>
+                            <span>0</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article>
+                <div class="card-image">
+                    <img src="https://i.pinimg.com/736x/1a/55/88/1a55884043ca971d037b777e589f241f.jpg" alt="BLACKPINK">
+                </div>
+                <div class="card-content">
+                    <h2>BLACKPINK - Rainhas Globais</h2>
+                    <p class="artigo-autor">Por: Melissa</p>
+                    <p class="description">BLACKPINK é o grupo feminino mais seguido do mundo e foi o primeiro a se apresentar no Coachella e no Super Bowl.</p>
+                    <div class="actions">
+                        <button class="like">
+                            <svg fill="#ec4899" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3 9.24 3 10.91 3.81 12 5.09 13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                            <span>0</span>
+                        </button>
+                        <button class="idea">
+                            <svg fill="none" stroke="#c084fc" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM3.75 21.75h16.5" />
+                            </svg>
+                            <span>0</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article>
+                <div class="card-image">
+                    <img src="https://i.pinimg.com/736x/76/a7/c1/76a7c16889c91b22486d4bade4730320.jpg" alt="Stray Kids">
+                </div>
+                <div class="card-content">
+                    <h2>Stray Kids - Autoprodução</h2>
+                    <p class="artigo-autor">Por: Melissa</p>
+                    <p class="description">Quase todas as músicas do Stray Kids são criadas pelos próprios membros. Eles são conhecidos como um dos grupos mais criativos do K-pop.</p>
+                    <div class="actions">
+                        <button class="like">
+                            <svg fill="#ec4899" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3 9.24 3 10.91 3.81 12 5.09 13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                            <span>0</span>
+                        </button>
+                        <button class="idea">
+                            <svg fill="none" stroke="#c084fc" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM3.75 21.75h16.5" />
+                            </svg>
+                            <span>0</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <script>
+        const botoes = document.querySelectorAll("button");
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+            botao.addEventListener("click", function () {
+                let texto = botao.querySelector("span");
+                if (curtiu === false) {
+                    texto.textContent = parseInt(texto.textContent) + 1;
+                    curtiu = true;
+                } else {
+                    texto.textContent = parseInt(texto.textContent) - 1;
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
